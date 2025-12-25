@@ -1,0 +1,1 @@
+Wallpaper updater for every interval 
